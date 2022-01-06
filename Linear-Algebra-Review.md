@@ -1,0 +1,1 @@
+In this page we will review background information needed for this course. 
